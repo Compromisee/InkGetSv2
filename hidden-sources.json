@@ -232,6 +232,62 @@
       "homepage": "https://hentainexus.com",
       "module": "sources/hentainexus.js",
       "hidden": true
+    },
+    {
+      "id": "hentai20",
+      "name": "Hentai20",
+      "homepage": "https://hentai20.io",
+      "module": "sources/hentai20.js",
+      "hidden": true
+    },
+    {
+      "id": "manga18fx",
+      "name": "Manga18fx",
+      "homepage": "https://manga18fx.com",
+      "module": "sources/manga18fx.js",
+      "hidden": true
+    },
+    {
+      "id": "eahentai",
+      "name": "EAHentai",
+      "homepage": "https://eahentai.com",
+      "module": "sources/eahentai.js",
+      "hidden": true
+    },
+    {
+      "id": "multporn",
+      "name": "Multporn",
+      "homepage": "https://multporn.net",
+      "module": "sources/multporn.js",
+      "hidden": true
+    },
+    {
+      "id": "myhotcomix",
+      "name": "MyHotComix",
+      "homepage": "https://myhotcomix.com",
+      "module": "sources/myhotcomix.js",
+      "hidden": true
+    },
+    {
+      "id": "svscomics",
+      "name": "SVS Comics",
+      "homepage": "https://read.svscomics.com",
+      "module": "sources/svscomics.js",
+      "hidden": true
+    },
+    {
+      "id": "hentainame",
+      "name": "Hentai.name",
+      "homepage": "https://www.hentai.name",
+      "module": "sources/hentainame.js",
+      "hidden": true
+    },
+    {
+      "id": "eightmuses",
+      "name": "8muses",
+      "homepage": "https://comics.8muses.com",
+      "module": "sources/eightmuses.js",
+      "hidden": true
     }
   ],
   "files": {
@@ -273,8 +329,18 @@
     "sources/mangadot-common.js": "3c96fcea78d28acdcbfdbb745d8f4d154656d46cf1b090f7ad267a317ae26e7a",
     "sources/hentaifox.js": "2c664b6483ee7edfd36094180be81bbb323b3ba2b99b1bcede2998ddb80f60af",
     "sources/source-pages.js": "d2bfedc65694d385585df4132f6baa5aefeeda1455421ceee5b360b91662f798",
-    "sources/hentaienvy.js": "227f315ff59d96997da13d34985c2c42fff82e47e4d23c52e6c762339063e76f",
-    "sources/hentainexus.js": "b0f0bf0c01b33c1cfca3f34ea7949db1df3e6491ce4a82f5df6a0cd755fdc925"
+    "sources/hentaienvy.js": "126a4153b0092935286d77bc9b8bc3b51234617904d7d171ba9de661ceaa0f59",
+    "sources/hentainexus.js": "b0f0bf0c01b33c1cfca3f34ea7949db1df3e6491ce4a82f5df6a0cd755fdc925",
+    "sources/hentaienvy-tags.js": "3085c66f78c9b274520edcaa3827e75c3b204dd8dfe929d9aca59ce3d3fb27bb",
+    "sources/hentai20.js": "394d55272fe2e873e04a5e7edd23298ae0b4bf47e4ab7b35a30559179039eb0d",
+    "sources/manga18fx.js": "cf3c93bb28a5f81a358fb544b27b6b09f278b58a203bad1edb228335ec6e0d9b",
+    "sources/eahentai.js": "92ee02e3fa9bfc8d443eccac95ff215c22e57f261b1e534847d569d356939459",
+    "sources/multporn.js": "cc6e899dede04963f995fa36b6e0eb0ff3042a3c38367fee3cbed41383dfa0a3",
+    "sources/myhotcomix.js": "c60838209033de01a77459d8c209011fe3e05af7b23d0f5a08b9d919d548b8ab",
+    "sources/comic-scan.js": "61263bd4aba6ee7a20259d91f030f4116a5a9d6510b3606e5556b6bb081c1cbb",
+    "sources/svscomics.js": "ae9af69a9a1a633ccf492255e60c839a1f241ca4ea17c4ad2c5e01e99e857c91",
+    "sources/hentainame.js": "f31056be24c61d1c2f0310a442757ed6cf2b6bf3aee037f4286a08d638413c28",
+    "sources/eightmuses.js": "51dd8d5f431f7ea727abbb044e7ec80778ac8d43f5f7606347f7285c2f5fed47"
   },
   "extensions": []
 }
